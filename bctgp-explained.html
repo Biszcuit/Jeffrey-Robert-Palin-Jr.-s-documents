@@ -16,12 +16,12 @@
 <main>
   <div class="doc-head">
     <h1 class="doc-title">BCTGP - explained</h1>
-    <p class="doc-meta">Word document, 118,538 words, 300 KB</p>
+    <p class="doc-meta">Word document, 119,168 words, 302 KB</p>
   </div>
   <div class="actions" role="toolbar" aria-label="Document actions">
     <div class="actions-inner">
       <a class="btn btn-quiet" href="BCTGP%20-%20explained.docx" download="BCTGP - explained.docx">Download</a>
-      <button class="btn btn-ink" type="button" id="copy-button" data-words="118,538">Copy to clipboard</button>
+      <button class="btn btn-ink" type="button" id="copy-button" data-words="119,168">Copy to clipboard</button>
       <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
     </div>
   </div>
@@ -1096,20 +1096,22 @@ The level sets need not be Cauchy surfaces in the full, two-sided sense. Because
 toward the past along every inextendible causal curve and increases strictly and continuously along
 it, such a curve meets a level set exactly once if it reaches larger values of τ, and not at all
 otherwise; a nonempty level set is therefore a Cauchy surface exactly when every future-inextendible
-causal curve passes beyond it. A worldline that ends at a black-hole singularity typically has
-bounded τ, so in a universe containing black holes later level sets are not met by it and are future
-Cauchy surfaces without being Cauchy surfaces. This is the geometric condition that generation
-requires, and the geometry requires nothing more: a system whose worldline has ended at a
-singularity before a given stage is not among what exists at that stage, and every worldline that
-continues past a level set crosses it exactly once. The future Cauchy property is necessary for
-generative sufficiency but does not by itself establish it. That the data on a level set actually
-determine their successors, or fix the probabilities of their successors, is a further, dynamical
-matter. It holds for general relativity and for relativistic field theories with well-posed initial-
-value formulations, given data of suitable regularity on smooth spacelike hypersurfaces (§7;
-Proposition 17.2), and extending it to level sets with corners would require a generalized
-formulation not established here; for the fundamental laws, including any quantum-gravitational
-completion, it is the generability requirement of §12.2, which CTGP treats as a refutable commitment
-rather than as a consequence of the geometry.
+causal curve passes beyond it. A worldline that ends at the Cauchy horizon inside a rotating black
+hole, whose causal past contains the entire exterior, meets every later level set despite its finite
+proper time (§9.4.1). A worldline that ends at a spacelike black-hole singularity, as in the
+Schwarzschild interior, instead has bounded τ, so in a universe containing such black holes later
+level sets are not met by it and are future Cauchy surfaces without being Cauchy surfaces. This is
+the geometric condition that generation requires, and the geometry requires nothing more: a system
+whose worldline has ended at a singularity before a given stage is not among what exists at that
+stage, and every worldline that continues past a level set crosses it exactly once. The future
+Cauchy property is necessary for generative sufficiency but does not by itself establish it. That
+the data on a level set actually determine their successors, or fix the probabilities of their
+successors, is a further, dynamical matter. It holds for general relativity and for relativistic
+field theories with well-posed initial-value formulations, given data of suitable regularity on
+smooth spacelike hypersurfaces (§7; Proposition 17.2), and extending it to level sets with corners
+would require a generalized formulation not established here; for the fundamental laws, including
+any quantum-gravitational completion, it is the generability requirement of §12.2, which CTGP treats
+as a refutable commitment rather than as a consequence of the geometry.
 
 CTGP is formulated for globally hyperbolic spacetimes. This restriction follows from the framework's
 stated postulates rather than being adopted for convenience, and it matters which postulates deliver
@@ -1988,10 +1990,15 @@ the conditions stated in §11.4. Each co-present system also carries its own pro
 general differs from the cosmic value — a system with peculiar velocity accumulates less between Σ_σ
 and Σ_{σ+dσ} than a matter-frame worldline does, and a clock at rest in a gravitational well
 accumulates less for the same reason. The two arm-raisers therefore share one cosmic proper time and
-carry non-identical local times simultaneously. This introduces no second kind of time. There is one
-quantity, proper time, evaluated along different worldlines; what distinguishes the cosmic value is
-the congruence along which it is measured and the fact that its level sets foliate the spacetime,
-not that it is a different sort of thing.
+carry non-identical local times simultaneously. More generally, global time and local time are
+always co-present. Global time is universal cosmological time; local time is the proper time each
+system carries; and while a system’s local time continues, every event on its worldline lies on a
+level set of cosmological time and so occurs at that level set’s global time. This introduces no
+second kind of time. There is one quantity, proper time, evaluated along different worldlines, so
+cosmological time and local time are both time and equally valid as time: neither is a lesser or
+conventional stand-in for the other, and they differ in role, not in validity. What distinguishes
+the cosmic value is the congruence along which it is measured and the fact that its level sets
+foliate the spacetime, not that it is a different sort of thing.
 
 This is why the matter-frame congruence enters as a realization rather than as a criterion of
 membership. Cosmological time is attained along the maximizing geodesics, which in cosmology are the
@@ -2009,6 +2016,22 @@ generated at each stage is the system’s state, not the system anew: the system
 whose successively generated states are qualitatively identical, not one standing outside the
 succession.
 
+Although the parameter imposes no shared clock, it does bound every clock that tracks local time.
+For every event q with τ(q) ≥ a, τ(q) = a + d(S_a, q) (§6.1), so no causal curve from the level set
+S_a to q is longer than τ(q) − a. Between level sets S_a and S_b with a &lt; b, therefore, no system
+accumulates more than b − a of proper time: the maximizing geodesics attain that value, and systems
+moving relative to them or held at rest in gravitational wells fall short of it. A finite upper
+bound on cosmological time would accordingly bound every local time: if τ never exceeds a finite
+value τ_{max}, as in a recollapsing cosmology, no worldline accumulates more than τ_{max} of proper
+time since the initial singularity. The converse does not hold. A worldline that falls into a black
+hole whose singularity is spacelike, as in the Schwarzschild interior, reaches it after a finite
+proper time and at a finite value of τ, so it meets no later level set, although later level sets
+are still generated elsewhere (§6.1; §9.5). Inside a rotating black hole, a worldline may instead
+end at the Cauchy horizon, whose causal past contains the entire exterior; its proper time is again
+finite, but where cosmological time has no end, τ increases without bound along it, so it meets
+every later level set. In both cases local time ends after a finite proper time while cosmological
+time continues, so an end of local time does not imply an end of cosmological time.
+
 In brief. CTGP's simultaneity isn't Newton's absolute 'cosmic now.' Newton's time is imposed from
 outside and flows identically everywhere, so every clock in the universe ticks at the same rate and
 agrees on the same reading. CTGP rejects that. In CTGP, two events are co-present when they belong
@@ -2016,11 +2039,20 @@ to the same generative stage of reality, the same instant in the present's conti
 dividing line isn't imposed from outside. It's fixed by the geometry the universe's own matter
 produces, and on large scales it's the frame in which the cosmic microwave background looks uniform.
 Co-present events don't share proper time, clock rates, or any synchronization, and relativity's
-local effects like time dilation stay fully intact. Picture two people raising their arms billions
-of light years apart. They can never signal each other, and their clocks don't agree, but they still
-belong to the same stage of the present. Think of a computer’s shared system time, with each program
-showing its own timer — except that no clock anywhere keeps the present; the universe’s own
-structure does.
+local effects like time dilation stay fully intact. Cosmic time does set a ceiling, though: no clock
+tracking local time can ever run ahead of it, and a clock that falls into a black hole can reach the
+end of its local time while cosmic time goes on everywhere else. Put simply, global time and local
+time are always co-present: global time is universal cosmological time, and any local time, for as
+long as it exists, belongs to the same stage of the present as global time. Both are time, and
+equally valid as time: global time settles which events are co-present, and local time is the time
+each system's own physical processes run on. Clocks aren't tied to either one. A clock built
+anywhere can be designed to track local time, global time, or both, wherever it is located: to track
+global time, it sets itself from the local cosmic microwave background temperature and corrects its
+rate for its motion relative to that background and for local gravity, much as GPS satellite clocks
+are rate-adjusted. Picture two people raising their arms billions of light years apart. They can
+never signal each other, and their local times don't agree, but they still belong to the same stage
+of the present. Think of a computer’s shared system time, with each program showing its own timer —
+except that no clock anywhere keeps the present; the universe’s own structure does.
 
 9.4.2 Why There Is Always a Present
 
@@ -2145,18 +2177,20 @@ spacetimes known to require it — Kerr interiors, Taub-NUT, and Gödel universe
 with our observed cosmological boundary conditions. Kerr interiors are idealized; real astrophysical
 black holes formed by collapse develop apparent horizons whose exterior regions remain globally
 hyperbolic, with well-posed dynamics. CTGP’s generative structure continues without interruption in
-the exterior. Worldlines that fall inside and reach the singularity end there, typically at finite
+the exterior. Worldlines that fall inside and reach a spacelike singularity end there at finite
 cosmological time; later level sets do not meet them, which is why those level sets are future
-Cauchy surfaces rather than Cauchy surfaces (§6.1). Perturbations are also expected to make the
-Cauchy horizon singular through mass inflation. In Christodoulou’s formulation of strong cosmic
-censorship, the maximal globally hyperbolic development of generic initial data is expected to admit
-no extension whose metric has locally square-integrable Christoffel symbols, a regularity threshold
-associated with weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk
-2025). For generic perturbations of Kerr black holes, this inextendibility remains conjectural. Mass
-inflation therefore gives strong reason to doubt that the idealized analytic extension of the Kerr
-interior beyond the inner horizon is physically realized, although it does not by itself establish
-that no continuation is possible. These three anchors ground the three-option framework in
-established GR results.
+Cauchy surfaces rather than Cauchy surfaces (§6.1). Worldlines that instead reach the Cauchy
+horizon, whose causal past contains the entire exterior, do so after finite proper time but meet
+every later level set (§9.4.1). Perturbations are also expected to make the Cauchy horizon singular
+through mass inflation. In Christodoulou’s formulation of strong cosmic censorship, the maximal
+globally hyperbolic development of generic initial data is expected to admit no extension whose
+metric has locally square-integrable Christoffel symbols, a regularity threshold associated with
+weak formulations of the Einstein equations (Christodoulou 2009; Dafermos and Luk 2025). For generic
+perturbations of Kerr black holes, this inextendibility remains conjectural. Mass inflation
+therefore gives strong reason to doubt that the idealized analytic extension of the Kerr interior
+beyond the inner horizon is physically realized, although it does not by itself establish that no
+continuation is possible. These three anchors ground the three-option framework in established GR
+results.
 
 9.6 Emergent but Law-Selecting Structures
 <span class="rule-line">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</span>
@@ -3809,10 +3843,10 @@ is the future-directed unit tangent of that geodesic, so g^{μν}∂_μτ∂_ν�
 
 Remark. Clause (iii) is the future Cauchy property: for S_a = {τ = a}, D^+(S_a) = {τ ≥ a}. A
 nonempty level set is a Cauchy surface in the full sense exactly when every future-inextendible
-causal curve passes beyond it (§6.1). In universes containing black holes, later level sets are
-therefore future Cauchy surfaces without being Cauchy surfaces. On the geometric side, generation
-needs only the future Cauchy property; that the data on a level set fix their successors is the
-separate dynamical requirement of generability (§12.2).
+causal curve passes beyond it (§6.1). In universes containing black holes with spacelike
+singularities, later level sets are therefore future Cauchy surfaces without being Cauchy surfaces.
+On the geometric side, generation needs only the future Cauchy property; that the data on a level
+set fix their successors is the separate dynamical requirement of generability (§12.2).
 
 Proposition 17.5 (Existence and monotonicity of σ). (1) Existence: if cosmological time is regular,
 then σ = F(τ), with F smooth and F′ &gt; 0, is a time function whose level sets are future Cauchy
@@ -6231,11 +6265,14 @@ it). The curve never meets S_a, so S_a is not a Cauchy surface. □
 
 In FLRW models with a big-bang singularity, whether they expand forever or recollapse, cosmological
 time is the FLRW time and every level set is a Cauchy surface. But a causal curve that ends at a
-singularity inside a black hole typically has bounded T, and level sets beyond that bound are not
-met by it. In universes containing black holes, later level sets can therefore be future Cauchy
-surfaces without being Cauchy surfaces. Any CTGP claim that the present is a Cauchy surface should
-accordingly be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy
-property as the general statement.
+spacelike singularity inside a black hole, as in the Schwarzschild interior, has bounded T, and
+level sets beyond that bound are not met by it. In universes containing such black holes, later
+level sets can therefore be future Cauchy surfaces without being Cauchy surfaces. A causal curve
+that ends at the Cauchy horizon of a rotating black hole has no such bound: that horizon’s causal
+past contains the entire exterior, so the curve meets every later level set despite its finite
+length (Parts I–IV, §9.4.1). Any CTGP claim that the present is a Cauchy surface should accordingly
+be restricted to the level sets satisfying Proposition 13.1, with the future Cauchy property as the
+general statement.
 
 For quantum fields on such a background, a state is assigned to each admissible hypersurface, as a
 density operator ρ_Σ or a vector state Ψ_Σ in a suitable representation. In curved-spacetime quantum
