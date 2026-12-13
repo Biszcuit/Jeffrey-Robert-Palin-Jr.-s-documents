@@ -16,12 +16,12 @@
 <main>
   <div class="doc-head">
     <h1 class="doc-title">Info</h1>
-    <p class="doc-meta">Word document, 42,517 words, 126 KB</p>
+    <p class="doc-meta">Word document, 42,594 words, 126 KB</p>
   </div>
   <div class="actions" role="toolbar" aria-label="Document actions">
     <div class="actions-inner">
       <a class="btn btn-quiet" href="Info.docx" download="Info.docx">Download</a>
-      <button class="btn btn-ink" type="button" id="copy-button" data-words="42,517">Copy to clipboard</button>
+      <button class="btn btn-ink" type="button" id="copy-button" data-words="42,594">Copy to clipboard</button>
       <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
     </div>
   </div>
@@ -289,7 +289,8 @@ measure:
 • Frequency oscillations in brain waves (gamma, theta, etc.)
 • Region-specific activations (e.g., hippocampus for episodic recall, visual cortex for imagery)
 
-From this, researchers can often infer the type of mental state, such as:
+From this, researchers can often infer the type of mental state, probabilistically and under
+controlled conditions, such as:
 
 • Remembering a scene vs. imagining one,
 • Recognizing something familiar vs. novel,
@@ -308,11 +309,12 @@ hippocampus, amygdala, and sensory association areas.
 This is because both rely on reconstructive simulation — your brain reactivates the same networks
 that were used when perceiving the real thing.
 
-The only consistent differences tend to be:
+The differences that do appear are average tendencies, rules of thumb that can fail in either
+direction:
 
 • Sensory vividness (real memories often have richer sensory traces),
-• Contextual tagging (memories encoded with strong sensory or emotional context are more likely to
-  be real),
+• Contextual tagging (memories of real events more often carry rich sensory and contextual detail,
+  though strong emotion makes a memory feel vivid and certain more than it makes it accurate),
 • Prefrontal cortex monitoring (used to judge the source of a memory — did I see this, or just
   imagine it?).
 
@@ -342,7 +344,8 @@ Even the person themselves can’t always tell.
 
 Aspect Description
 
-Current BCI ability Detects memory recall and type of imagery, but not truth value
+Current BCI ability Estimates memory recall and type of imagery under controlled conditions, but not
+truth value
 
 Brain’s own distinction Does not store a built-in “real vs imagined” flag
 
@@ -354,10 +357,11 @@ Hard limit Without external reference, neural signals alone cannot verify factua
 
 In essence
 
-A neural interface can “read the story,” but it can’t tell whether that story was ever performed on
-the stage of reality or just written in the mind’s theater.
+Under controlled conditions and with the person’s cooperation, a neural interface can at most
+estimate what kind of story is being told, but it can’t tell whether that story was ever performed
+on the stage of reality or just written in the mind’s theater.
 
-It could say, “This brain is replaying a vivid beach scene,”
+It might estimate, “This brain is probably recalling a scene, likely a beach,”
 
 but not, “Yes, that person really went to that beach.”
 
@@ -400,7 +404,7 @@ Yes — memory storage is physical, in the sense that it involves:
 • rearrangements of synaptic proteins,
 • shifts in neurotransmitter receptor density,
 • gene expression changes within neurons,
-• and possibly, microstructural remodeling of dendritic spines.
+• and microstructural remodeling of dendritic spines.
 
 Those molecular and structural modifications are physical correlates of memory.
 
@@ -472,8 +476,8 @@ that experience from fragments, guided by:
 
 So, every recall is a reconstruction, not a replay.
 
-And each reconstruction slightly rewrites the stored version — like opening and resaving a file that
-compresses each time.
+And each reconstruction can alter the stored version, but much of the encoding endures between
+recalls and constrains what is rebuilt.
 
 How accurate are memories at first?
 
@@ -493,7 +497,7 @@ So even at creation, memory isn’t a perfect copy of reality — it’s your in
 
 Do they stay accurate over time?
 
-No — accuracy decays and drifts with time.
+Not reliably — much of a memory can endure, but accuracy can decay and drift with time.
 
 Every time you recall a memory:
 
@@ -519,7 +523,7 @@ Encoding (initial storage) Partially accurate Selective attention, perception bi
 
 Short-term recall Fairly accurate Minimal distortion
 
-Repeated recall over time Gradually less accurate Reconsolidation and reinterpretation
+Repeated recall over time Can become less accurate Reconsolidation and reinterpretation
 
 Long-term memory (years later) Can diverge significantly Emotional bias, cultural reinforcement,
 suggestion
@@ -674,15 +678,16 @@ control which ones interact, which ones render, which simulation context they be
 “If a man-made ‘computer “simulation that is an app” that is detailed/complex enough to enable a
 digital-made “computer ” simulation that is an app’ that is detailed/complex enough to enable
 another digital-made ‘computer “simulation that is an app” and so on’, each new simulation in the
-simulation is another universe/layer/level, but the original non-digital world is always
-identifiable in principle as the base layer, because every simulation, at any depth, ultimately runs
-on physical hardware that exists in the non-digital world. Quantum randomness would not give it away
-by itself: a simulation can draw genuinely random numbers from hardware random-number generators,
-and quantum physics can, in principle, be simulated digitally. What does limit the layers is cost.
-Each nested layer has at most the computing capacity of the layer hosting it, and simulating quantum
-systems in full detail on ordinary computers takes resources that grow exponentially with system
-size, so deeper layers must be slower, smaller, or coarser approximations of the non-digital world’s
-physics. It’s a form of a multiverse, but only for digital thinkers.
+simulation is another universe/layer/level, but the original non-digital world is always the base
+layer, because every simulation, at any depth, ultimately runs on physical hardware that exists in
+the non-digital world, though from inside a layer that base need not be identifiable as such.
+Quantum randomness would not give it away by itself: a simulation can draw genuinely random numbers
+from hardware random-number generators, and quantum physics can, in principle, be simulated
+digitally. What does limit the layers is cost. Each nested layer has at most the computing capacity
+of the layer hosting it, and simulating quantum systems in full detail on ordinary computers takes
+resources that grow exponentially with system size, so deeper layers must be slower, smaller, or
+coarser approximations of the non-digital world’s physics. It’s a form of a multiverse, but only for
+digital thinkers.
 Now make other man-made multiple ‘computer “simulation that is an app” that is detailed/complex
 enough to enable a digital-made “computer ” simulation that is an app’ that is detailed/complex
 enough to enable another digital-made ‘computer “simulation that is an app” and so on’, each new
@@ -3850,13 +3855,13 @@ bypassing causality.
 The Emergent Role of Volition and Self-Agency in Origination
 <span class="rule-line">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</span>
 
-Here’s where volition (the willful direction of mental effort) and self-agency (the sense of
-authoring your own processes) come into play—not as the ultimate source of all internal signals,
-especially not the very first ones rooted in your past (like basic sensory responses or instinctive
-urges, which stem purely from causal biology). Instead, they act as sources for specific, emergent
-types of signals, particularly those involved in reasoning, problem-solving, and creative invention.
-This isn’t about omnipotent control but about guiding and amplifying causal processes to produce
-novelty.
+Here’s where volition (the willful direction of mental effort) and self-agency (the functional and
+felt authorship of your own processes) come into play—not as the ultimate source of all internal
+signals, especially not the very first ones rooted in your past (like basic sensory responses or
+instinctive urges, which stem purely from causal biology). Instead, they act as sources for
+specific, emergent types of signals, particularly those involved in reasoning, problem-solving, and
+creative invention. This isn’t about omnipotent control but about guiding and amplifying causal
+processes to produce novelty.
 
 • Volition as a Directive Force: When originating a fictional character, volition allows you to
   intentionally steer the signal generation. You might start with a vague prompt (e.g., “I need a
@@ -3866,16 +3871,17 @@ novelty.
   of causal patterns but then influences subsequent firings, creating a feedback loop. For example,
   deciding to “make the character more complex” isn’t a passive awareness—it’s a volitional act that
   generates new signals, leading to fresh ideas like unique motivations or appearances.
-• Self-Agency in Creative Synthesis: Self-agency provides the feeling of ownership over this
-  process, enabling you to “own” the origination without it being prewritten. It’s not about
-  interfering or investing in every outcome (which could veer into overcontrol) but about a neutral,
-  non-interfering stance where you coexist with the emerging ideas, allowing them to develop without
-  forcing allegiance or malice. In fiction writing, this might mean letting a character’s
-  personality evolve organically through your agency—restraining from over-editing too soon, out of
-  respectful indifference to rigid plans. This agency isn’t the root of all signals but selectively
-  sources those tied to deliberate creation, like devising solutions or resolves in a story. It’s
-  how reasoning happens: you volitionally combine signals to think up plot twists or character arcs,
-  turning raw causal inputs into structured, original outputs.
+• Self-Agency in Creative Synthesis: Self-agency provides both the functional authorship of this
+  process and the felt ownership of it, enabling you to “own” the origination without it being
+  prewritten. It’s not about interfering or investing in every outcome (which could veer into
+  overcontrol) but about a neutral, non-interfering stance where you coexist with the emerging
+  ideas, allowing them to develop without forcing allegiance or malice. In fiction writing, this
+  might mean letting a character’s personality evolve organically through your agency—restraining
+  from over-editing too soon, out of respectful indifference to rigid plans. This agency isn’t the
+  root of all signals but selectively sources those tied to deliberate creation, like devising
+  solutions or resolves in a story. It’s how reasoning happens: you volitionally combine signals to
+  think up plot twists or character arcs, turning raw causal inputs into structured, original
+  outputs.
 
 This emergent quality means volition and self-agency aren’t illusions—they’re functional layers that
 build on causality to enable things like innovation. They’re particularly vital for “particular
