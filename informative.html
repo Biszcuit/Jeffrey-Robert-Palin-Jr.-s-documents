@@ -16,7 +16,7 @@
 <main>
   <div class="doc-head">
     <h1 class="doc-title">Informative</h1>
-    <p class="doc-meta">Word document, 29,111 words, 69 KB</p>
+    <p class="doc-meta">Word document, 29,111 words, 68 KB</p>
   </div>
   <div class="actions" role="toolbar" aria-label="Document actions">
     <div class="actions-inner">
@@ -644,7 +644,7 @@ Causal connection also holds at the universe-wide level. Each whole-universe sta
 
 In standard local relativistic quantum field theory, the locality of interactions is part of the mathematical structure. Interaction terms are built from fields and, where applicable, their derivatives evaluated at the same spacetime point. A simple example is:
 
-L_int(x) = g φ₁(x) φ₂(x) φ₃(x)
+L_int(x) = g φ_1(x) φ_2(x) φ_3(x)
 
 The fields in that expression are coupled at x, not through a fundamental interaction term directly joining independently specified events at different times.
 
@@ -664,7 +664,7 @@ Now, there are serious theoretical formulations that complicate any categorical 
 
 Schematically, its direct-action structure includes terms of the form:
 
-S_int ∼ Σ_{i≠j} ∫ dτᵢ dτⱼ (ẋᵢ · ẋⱼ) δ((xᵢ − xⱼ)²)
+S_int ∼ Σ_{i≠j} ∫ dτ_i dτ_j (ẋ_i · ẋ_j) δ((x_i − x_j)²)
 
 Here the delta function restricts the coupled events to lightlike separation. Unlike the local interaction-density example, this term relates variables associated with different spacetime events. So I wouldn’t dismiss it as merely ordinary local field theory with different bookkeeping. The mathematical coupling really is nonlocal in its direct-action formulation. It also needs no mediating medium, because the law itself relates the coupled events. Whether a relation with nothing passing between its events counts as signals being made available, received, and/or acted upon is a further question.
 
@@ -818,9 +818,9 @@ V² + D² ≤ 1.
 This is important because it gives a physical meaning to the distinction between interference and accessible which-alternative information. As the alternatives become more distinguishable, the interference visibility decreases.
 It also explains why maintaining coherence becomes difficult when many environmental degrees of freedom are involved.
 Suppose the environmental state factors into N components and each component acquires a tiny amount of information distinguishing the alternatives. The total overlap is
-⟨e_BA|e_AB⟩ = ∏ₖ ⟨eₖ,BA|eₖ,AB⟩.
+⟨e_BA|e_AB⟩ = ∏_k ⟨e_{k,BA}|e_{k,AB}⟩.
 If each factor is approximately 1 − ε, then
-⟨e_BA|e_AB⟩ ≈ (1 − ε)ᴺ ≈ e^(−Nε).
+⟨e_BA|e_AB⟩ ≈ (1 − ε)^N ≈ e^(−Nε).
 Take ε = 10⁻⁶ and N = 10⁸. Then
 e^(−Nε) = e^(−100) ≈ 3.7 × 10⁻⁴⁴.
 Each environmental component carries very little distinguishing information, yet the combined effect almost completely suppresses interference.
@@ -849,13 +849,13 @@ These are significant developments, but “device-independent” doesn’t mean 
 Nor does a violation of a causal inequality automatically mean that fundamental spacetime itself has no definite causal structure. It means the observed correlations are incompatible with the relevant class of causally ordered models under the test’s assumptions.
 The next distinction is probably the most important one for the original question.
 In an ordinary laboratory quantum switch, the physical apparatus exists in a spacetime with an ordinary causal structure. The photon’s route can be coherently controlled so that it encounters the devices in different orders, but the apparatus itself doesn’t require spacetime to lose its causal ordering.
-For example, imagine two possible routes. Along one route the photon encounters A at an earlier time t₁ and B at a later time t₂. Along the other route it encounters B at t₁ and A at t₂.
+For example, imagine two possible routes. Along one route the photon encounters A at an earlier time t_1 and B at a later time t_2. Along the other route it encounters B at t_1 and A at t_2.
 The target operations are therefore associated with different spacetime regions depending on the route.
 We can represent the alternatives schematically as
-Route 1: A(t₁) → B(t₂)
-Route 2: B(t₁) → A(t₂),
+Route 1: A(t_1) → B(t_2)
+Route 2: B(t_1) → A(t_2),
 with
-t₁ &lt; t₂.
+t_1 &lt; t_2.
 The coherent quantum process doesn’t simply choose one route randomly. Both alternatives contribute to the quantum state, and their relative phase can affect measurement probabilities.
 Nevertheless, the individual time-localized interactions can be described within an ordinary spacetime causal structure.
 This is closely related to a result by Vilasini and Renner, published in Physical Review Letters in 2024. They showed, under their assumptions about relativistic causality and realizations in classical background spacetime, that indefinite-order processes require systems that are not localized in spacetime in the ordinary way. They also showed that such realizations admit a finer-grained description with a definite, acyclic causal order.
@@ -878,17 +878,17 @@ t_A = τ_A.
 The order therefore depends on the sign of
 τ_A − (τ_B + Δ).
 If the relative offset is a definite classical quantity, then for fixed intervention readings the order can be definite.
-But suppose the relative clock offset is in a coherent superposition of two distinguishable alternatives, δ₁ and δ₂, chosen so that the operations occur in opposite orders.
+But suppose the relative clock offset is in a coherent superposition of two distinguishable alternatives, δ_1 and δ_2, chosen so that the operations occur in opposite orders.
 Schematically, the initial state might be
-(|f_δ₁⟩ + |f_δ₂⟩)/√2 ⊗ |ψ⟩.
+(|f_{δ_1}⟩ + |f_{δ_2}⟩)/√2 ⊗ |ψ⟩.
 After the controlled interactions, it becomes
-(|f_δ₁⟩ ⊗ U_AU_B|ψ⟩ + |f_δ₂⟩ ⊗ U_BU_A|ψ⟩)/√2.
-Here the labels are chosen so that δ₁ corresponds to U_B acting first and δ₂ to U_A acting first.
+(|f_{δ_1}⟩ ⊗ U_AU_B|ψ⟩ + |f_{δ_2}⟩ ⊗ U_BU_A|ψ⟩)/√2.
+Here the labels are chosen so that δ_1 corresponds to U_B acting first and δ_2 to U_A acting first.
 Now suppose the two clock-offset alternatives are orthogonal and we measure only the target system, without accessing the clocks’ coherence. In this idealized model, tracing out the clocks removes the interference terms, so the target statistics are exactly those of an incoherent mixture:
 P(α) = ∫ dΔ |χ(Δ)|² P_Δ(α).
 Here χ(Δ) is the normalized clock-offset wavefunction and P_Δ(α) is the outcome probability for a definite offset Δ. The expression is a weighted average of definite-offset predictions. It doesn’t mean the full quantum state was an incoherent mixture; it means measurements restricted to the target cannot distinguish the two descriptions in this model. Coherent measurements involving the clocks can reveal the interference.
 If the two offset states are orthogonal and we measure the clock in the superposition basis
-|f_±⟩ = (|f_δ₁⟩ ± |f_δ₂⟩)/√2,
+|f_±⟩ = (|f_{δ_1}⟩ ± |f_{δ_2}⟩)/√2,
 then the corresponding probabilities are
 P(±) = ½[1 ± Re⟨U_AU_Bψ|U_BU_Aψ⟩].
 Again, the interference term distinguishes a coherent superposition of alternatives from an incoherent mixture.
@@ -903,10 +903,10 @@ Gravity makes the issue even more interesting.
 General relativity says that clocks tick at rates influenced by gravitational potential and spacetime geometry. If the source of the gravitational field is itself in a quantum superposition, one can investigate whether the relative timing of operations becomes correlated with different gravitational configurations.
 In a weak, approximately static gravitational field, the fractional proper-time difference associated with a gravitational-potential difference is approximately
 Δτ/τ ≈ ΔΦ/c².
-For a point mass M, the magnitude of the potential difference between distances r₁ and r₂ is
-|ΔΦ| = GM|1/r₁ − 1/r₂|.
+For a point mass M, the magnitude of the potential difference between distances r_1 and r_2 is
+|ΔΦ| = GM|1/r_1 − 1/r_2|.
 Therefore,
-|Δτ|/τ ≈ (GM/c²)|1/r₁ − 1/r₂|.
+|Δτ|/τ ≈ (GM/c²)|1/r_1 − 1/r_2|.
 To get an idea of the scale, imagine a 1 kg mass in a hypothetical superposition of configurations placing it 1 cm and 2 cm from a clock.
 Using
 G ≈ 6.67 × 10⁻¹¹ m³ kg⁻¹ s⁻²,
@@ -943,7 +943,7 @@ It would be a mistake to argue that because the laboratory arrangements are deli
 As far as established observations go, we have laboratory evidence for operational indefinite causal order, but no confirmed observation of its spontaneous occurrence in nature, whether since the Solar System formed or earlier.
 The deeper possibility involves quantum superpositions of spacetime geometry.
 Suppose the gravitational field can occupy a coherent superposition of configurations represented schematically by
-|Ψ⟩ = α|g₁⟩ + β|g₂⟩.
+|Ψ⟩ = α|g_1⟩ + β|g_2⟩.
 If the two geometries produce different causal relationships between relevant interventions, the combined process might not admit a single definite causal order of those interventions.
 The proposal sometimes called a gravitational quantum switch investigates this possibility. Zych, Costa, Pikovski and Brukner studied a gravitational approach to testing temporal order, and Castro-Ruiz and colleagues examined quantum clocks and the temporal localization of events in the presence of gravitating quantum systems.
 The idea is that the gravitational field itself could participate in coherently controlling which operation precedes another.
@@ -951,7 +951,7 @@ Unlike an ordinary photonic switch built in a fixed classical spacetime, such a 
 But the gravitational quantum switch remains a proposal, not an experimentally established demonstration of fundamentally indefinite spacetime causal order.
 Even a successful future experiment would need careful interpretation. One would have to establish what class of definite-order descriptions its results actually exclude.
 And the mathematical expression
-α|g₁⟩ + β|g₂⟩
+α|g_1⟩ + β|g_2⟩
 is only schematic. In a full quantum-gravity theory, identifying physical geometries, defining observables, and comparing events across different geometrical configurations are themselves nontrivial problems.
 This brings us back to the question about time itself.
 One possibility is that indefinite operational causal order reflects something genuinely fundamental. Perhaps there is no deeper fact specifying which of two operations came first, because the physical theory simply does not contain such a fact.
@@ -1025,8 +1025,8 @@ That brings me to a framework I’ve been developing called Cosmic-Time Generati
 CTGP proposes that only the currently generated state of the universe physically exists. Earlier states genuinely existed when they were present, but they have ceased to exist as those states. The present physical configuration of matter, fields, and radiation bears causal consequences and records of earlier events. Put simply, an earlier state of the universe, State A, physically, gaplessly, lawfully, and causally turns into a later state, State B, leaving State A no longer existing. A cooling cup of coffee shows the same thing on a small scale: once coffee at 80 °C has cooled to 60 °C, no 80 °C coffee still exists anywhere; the same coffee is now at 60 °C. Future states have not yet been generated.
 Within its intended domain, CTGP identifies the global present with a level set of cosmological time, provided the spacetime satisfies the conditions necessary for those level sets to serve as an appropriate global foliation.
 Schematically:
-Σₐ = { p ∈ M : τ(p) = a }
-Here M is the spacetime represented by the relativistic mathematical model, τ is the cosmological time function, and Σₐ is the set of events assigned the same cosmological-time value a.
+Σ_a = { p ∈ M : τ(p) = a }
+Here M is the spacetime represented by the relativistic mathematical model, τ is the cosmological time function, and Σ_a is the set of events assigned the same cosmological-time value a.
 In CTGP, this construction is used to identify the currently generated global state. The spacetime model can represent the succession of states without requiring every represented state to coexist physically.
 That’s an important distinction: a mathematical representation of multiple temporal stages doesn’t automatically establish that all those stages physically exist together.
 For CTGP, two distant events are globally co-present when they belong to the currently generated cosmological-time hypersurface. Their simultaneity in that sense doesn’t require the observers involved to agree about simultaneity in their own inertial coordinates.
@@ -1073,7 +1073,7 @@ Via math alone, can mathematical theories have the math that reveal each event's
 
 Via math alone, meaning a theory's equations and laws without any empirical input, no, and that holds for past, present, and future events alike. A physical theory's math narrows down which events could possibly be the case at any time. But none of our current established theories determines every specific event by its laws alone, since each needs initial conditions and parameters that its laws don't supply. Something other than the laws has to supply those. In some theories, even that doesn't narrow things to a single possibility per time, whether that time is past, present, or future.
 
-The simplest way to see this is Newton's second law, F = ma. Take a free particle, so F = 0. Then a = 0, and integrating twice gives x(t) = x₀ + v₀t. The equation has done real work: it rules out the particle speeding up, slowing down, or curving. But x₀ and v₀ are left completely open. Every choice of them gives a different trajectory, and every one of those trajectories satisfies the law equally well. So at any given t, whether it's an earlier time, the present, or a later one, the law alone leaves infinitely many candidate positions. Notice that this includes the present: the law doesn't tell you where the particle is now any more than where it was or will be.
+The simplest way to see this is Newton's second law, F = ma. Take a free particle, so F = 0. Then a = 0, and integrating twice gives x(t) = x_0 + v_{0}t. The equation has done real work: it rules out the particle speeding up, slowing down, or curving. But x_0 and v_0 are left completely open. Every choice of them gives a different trajectory, and every one of those trajectories satisfies the law equally well. So at any given t, whether it's an earlier time, the present, or a later one, the law alone leaves infinitely many candidate positions. Notice that this includes the present: the law doesn't tell you where the particle is now any more than where it was or will be.
 
 A spring works the same way. From m d²x/dt² = −kx you get x(t) = A cos(ωt + φ), with ω = √(k/m). The math fixes the frequency, which is a genuine constraint. The amplitude A and phase φ, though, are only pinned down once you specify the spring's position and velocity at some time, and nothing in the equation itself supplies those.
 
@@ -1081,7 +1081,7 @@ Scale that up and nothing changes in principle. Einstein's field equations, G_μ
 
 On top of that, dimensionless constants like the fine-structure constant (about 1/137 at low energies) are measured, not derived. The Standard Model alone has 19 such free parameters in its basic form, and around 26 once neutrino masses are included.
 
-Now set up a complete initial-value problem: the equations plus fully specified data at one time, say the present. A deterministic theory with well-behaved equations then returns exactly one solution, and it fixes things in both directions. Plug measured values of x₀ and v₀ into x(t) = x₀ + v₀t and you get one position for every t, earlier as well as later. That's the Laplace's demon idea: an intellect for whom both past and future would be calculable from the present state.
+Now set up a complete initial-value problem: the equations plus fully specified data at one time, say the present. A deterministic theory with well-behaved equations then returns exactly one solution, and it fixes things in both directions. Plug measured values of x_0 and v_0 into x(t) = x_0 + v_{0}t and you get one position for every t, earlier as well as later. That's the Laplace's demon idea: an intellect for whom both past and future would be calculable from the present state.
 
 It's perfectly good mathematics, but notice what it leaves out. The present state is the input. The demon doesn't get the specifics of the present from the math at all. It gets them from the data, and only then does the math fix the specifics at other times.
 
@@ -1091,7 +1091,7 @@ The equation is also unchanged when you run time backward, so the mirror-image s
 
 The dome is a special construction, and people still argue about how much it tells us about realistic Newtonian systems. Mathematically, though, it's a clean counterexample to guaranteed uniqueness. General relativity has an analogous issue in certain spacetimes with Cauchy horizons, beyond which the data on a slice no longer fixes a unique continuation. That's a feature of particular solutions, not of the theory across the board.
 
-Determinism also isn't the same as predictability. In chaotic systems a small error δ₀ in your data typically grows roughly like δ₀e^(λt) over a range of times, where λ is the Lyapunov exponent. So "fixed in principle" doesn't mean "knowable in practice." Running the equations backward is no better: in typical chaotic systems, errors grow just as quickly when you retrodict as when you predict.
+Determinism also isn't the same as predictability. In chaotic systems a small error δ_0 in your data typically grows roughly like δ_{0}e^(λt) over a range of times, where λ is the Lyapunov exponent. So "fixed in principle" doesn't mean "knowable in practice." Running the equations backward is no better: in typical chaotic systems, errors grow just as quickly when you retrodict as when you predict.
 
 Quantum mechanics adds another layer. The Schrödinger equation, iħ ∂ψ/∂t = Ĥψ, is deterministic for ψ in both directions: given ψ at one time, it's fixed at every earlier and later time. But what ψ tells you about actual measurement outcomes is probabilities, via the Born rule P(a) = |⟨a|ψ⟩|². So in its standard formulation, even complete present data narrows a future measurement's outcome only to a weighted set of candidates. Retrodiction has a parallel problem. On readings where measurement collapses ψ, many different earlier states could have led to the same post-measurement state, so present data doesn't single out earlier specifics either.
 
@@ -1103,7 +1103,7 @@ Some proposals push in this direction. Hartle and Hawking's no-boundary proposal
 
 More generally, even a theory with a single solution would still need observation to confirm it describes our world rather than just a consistent mathematical one, because a uniqueness proof says nothing about which model reality matches. And bare math doesn't even say what its symbols stand for. It takes rules linking them to observables to turn equations into a physical theory at all.
 
-There's also the "per given time" aspect of the question. In all of these equations, t is just a parameter. Nothing in x(t) = x₀ + v₀t marks any particular value of t as now. That's true even in Newtonian physics with absolute time: absolute time gives you a single ordering of instants, but the equations don't say which instant is present. Einstein reportedly told Carnap that this bothered him, that physics has no place for the Now. So the math can't, on its own, even sort events into past, present, and future. That sorting has to come from outside the equations. Whether only the present exists is a question the equations stay silent on either way.
+There's also the "per given time" aspect of the question. In all of these equations, t is just a parameter. Nothing in x(t) = x_0 + v_{0}t marks any particular value of t as now. That's true even in Newtonian physics with absolute time: absolute time gives you a single ordering of instants, but the equations don't say which instant is present. Einstein reportedly told Carnap that this bothered him, that physics has no place for the Now. So the math can't, on its own, even sort events into past, present, and future. That sorting has to come from outside the equations. Whether only the present exists is a question the equations stay silent on either way.
 
 So the second description is the accurate one, for past, present, and future alike, as long as "math alone" means the laws without empirical input. The laws reveal constraints on possible existence, sometimes drastic ones. But no current established theory's laws supply the conditions and parameters needed to single out our universe's actual course of events. On their own, they leave many possibilities open at every time, including the present.
 
@@ -1151,23 +1151,23 @@ and in a weak gravitational field you get approximately
 
 dτ ≈ dt (1 + Φ/c² − v²/2c²)
 
-where Φ is the gravitational potential, negative inside a well. At present our motion relative to the cosmic background, about 370 km/s, costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year, and the gravitational wells we sit in add more. More generally, if Sₐ is the surface where τ = a, then for any event q with τ(q) ≥ a,
+where Φ is the gravitational potential, negative inside a well. At present our motion relative to the cosmic background, about 370 km/s, costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year, and the gravitational wells we sit in add more. More generally, if S_a is the surface where τ = a, then for any event q with τ(q) ≥ a,
 
-τ(q) = a + d(Sₐ, q)
+τ(q) = a + d(S_a, q)
 
-where d(Sₐ, q) is the longest proper time along any causal curve from Sₐ to q. So between cosmic times a and b, no clock anywhere can accumulate more than b − a. Measured against cosmological time, clocks that track local time run at or below it and never above. When you compare two such clocks with each other, one can look stretched relative to the other, but against the common time they all sit at or under the same ceiling.
+where d(S_a, q) is the longest proper time along any causal curve from S_a to q. So between cosmic times a and b, no clock anywhere can accumulate more than b − a. Measured against cosmological time, clocks that track local time run at or below it and never above. When you compare two such clocks with each other, one can look stretched relative to the other, but against the common time they all sit at or under the same ceiling.
 
 Here's a way to picture it. In a universe with a Big Bang, imagine indestructible clocks started there and carried along every possible path, so there's one at every location and none ever stops. When you look at them, they disagree, because they've moved differently and sat in different gravitational wells. Now pick any event, look at all the clocks that could have gotten there, and take the one showing the most elapsed time. That reading is τ at that event. And that top reading is actually achieved, not just approached: when cosmological time is regular, a theorem guarantees a freely falling path from the initial singularity to every event that realizes the maximum. The clocks that come out on top are the ones that never fought the expansion and just rode along with it: the comoving ones. What makes their time common is that, in a homogeneous universe, all the comoving clocks read the same at the same cosmic moment everywhere, without anyone ever synchronizing them. They agree because they all started at the same beginning and the universe has been the same everywhere on average ever since. Every other clock reads less than that common value. So the "oldest clock" reading isn't any one clock's private time. It's the ceiling all of them share, and every clock's shortfall is measured against it.
 
 This isn't just a thought experiment, because the universe gives us something very close to that common clock: the cosmic microwave background. It's the light left over from when the universe became transparent, about 380,000 years after the Big Bang, and it fills every location. It lines up with cosmological time in three ways.
 
-First, it's the same in every direction to about one part in 100,000 once you take out the effect of our own motion, and its spectrum is the most perfect blackbody ever measured in nature. COBE's FIRAS instrument found deviations below about 50 parts per million of the peak, with a temperature today of T₀ = 2.72548 ± 0.00057 K. A blackbody that clean means the radiation was once in thermal equilibrium throughout the region we can see, which is the common hot early phase that the comoving clocks share. Uniformity that good is also what makes the idealized FLRW picture a good approximation to our universe, and that picture is where cosmological time coincides with the proper time of comoving clocks.
+First, it's the same in every direction to about one part in 100,000 once you take out the effect of our own motion, and its spectrum is the most perfect blackbody ever measured in nature. COBE's FIRAS instrument found deviations below about 50 parts per million of the peak, with a temperature today of T_0 = 2.72548 ± 0.00057 K. A blackbody that clean means the radiation was once in thermal equilibrium throughout the region we can see, which is the common hot early phase that the comoving clocks share. Uniformity that good is also what makes the idealized FLRW picture a good approximation to our universe, and that picture is where cosmological time coincides with the proper time of comoving clocks.
 
 Second, the temperature works as a clock. As the universe expands, the radiation cools as T ∝ 1/a(t), so at redshift z it should be
 
-T(z) = T₀ (1 + z)
+T(z) = T_0 (1 + z)
 
-That has been checked independently. Molecules in a galaxy at z = 0.89, excited by the background radiation, give 5.08 ± 0.10 K against a predicted 5.15 K. The Sunyaev–Zel'dovich effect in 158 galaxy clusters out to z ≈ 1.35 constrains any departure of the form T(z) = T₀(1 + z)^(1−α) to α = 0.011 ± 0.016, consistent with zero. So, as far as the universe is uniform on large scales, which we can check only within our observable region, comoving observers who measure the same background temperature are at the same cosmic time, counted from the hot early phase, with no synchronization convention involved. Fitting the full CMB data within the standard model gives the cosmological time at our location, the age of the universe, as 13.787 ± 0.020 billion years. The oldest stars and globular clusters come out at roughly 12 to 13 billion years, younger than that ceiling, which is what you'd expect if no clock can have run longer than cosmological time.
+That has been checked independently. Molecules in a galaxy at z = 0.89, excited by the background radiation, give 5.08 ± 0.10 K against a predicted 5.15 K. The Sunyaev–Zel'dovich effect in 158 galaxy clusters out to z ≈ 1.35 constrains any departure of the form T(z) = T_0(1 + z)^(1−α) to α = 0.011 ± 0.016, consistent with zero. So, as far as the universe is uniform on large scales, which we can check only within our observable region, comoving observers who measure the same background temperature are at the same cosmic time, counted from the hot early phase, with no synchronization convention involved. Fitting the full CMB data within the standard model gives the cosmological time at our location, the age of the universe, as 13.787 ± 0.020 billion years. The oldest stars and globular clusters come out at roughly 12 to 13 billion years, younger than that ceiling, which is what you'd expect if no clock can have run longer than cosmological time.
 
 Third, the CMB picks out the frame. On top of the uniform glow there's a dipole of about 3.36 mK, hotter in one direction and colder in the opposite one. That's the Doppler signature of our own motion at about 370 km/s relative to the comoving frame. Planck even detected the aberration and Doppler boosting of the small-scale pattern that this motion should produce, which confirms that the dipole is mostly our motion and not something built into the radiation. The frame in which the dipole vanishes is the frame of the comoving clocks, whose proper time is cosmological time.
 
@@ -1253,9 +1253,9 @@ ds² = −c² dt² + a(t)² dΣ²
 
 beginning in a Big Bang (a(t) → 0 as t → 0), τ is just the cosmic time t, the proper time of observers who ride along with the expansion. That's what "the age of the universe" means, about 13.8 billion years. The cosmic microwave background is the strongest evidence that our universe is close to this picture. It has the same temperature in every direction to about one part in 100,000 once our own motion is removed, and it cools with the expansion as
 
-T(z) = T₀ (1 + z)
+T(z) = T_0 (1 + z)
 
-with T₀ ≈ 2.725 K, a relation that has been checked out past redshift 1. So comoving observers anywhere who measure the same background temperature are at the same cosmic time, to good approximation, without anyone ever synchronizing anything. The dipole in that radiation, about 3.36 mK, is our own motion at roughly 370 km/s relative to the comoving frame, the frame whose clocks keep cosmological time to good approximation.
+with T_0 ≈ 2.725 K, a relation that has been checked out past redshift 1. So comoving observers anywhere who measure the same background temperature are at the same cosmic time, to good approximation, without anyone ever synchronizing anything. The dipole in that radiation, about 3.36 mK, is our own motion at roughly 370 km/s relative to the comoving frame, the frame whose clocks keep cosmological time to good approximation.
 
 Now, gapless. Andersson, Galloway and Howard showed that a regular τ is continuous (in fact locally Lipschitz). A continuous function on a connected spacetime takes all the values in between any two it takes, so the values of τ fill an unbroken interval. Since τ is positive everywhere and goes to zero toward the past without ever reaching it, that interval is
 
@@ -1283,11 +1283,11 @@ Co-occurring at the same cosmic time doesn't mean having the same local age, tho
 
 dτ_local = dt √(1 − v²/c²)
 
-and more generally, if Sₐ is the slice τ = a, then for any event q with τ(q) ≥ a,
+and more generally, if S_a is the slice τ = a, then for any event q with τ(q) ≥ a,
 
-τ(q) = a + d(Sₐ, q)
+τ(q) = a + d(S_a, q)
 
-where d(Sₐ, q) is the longest proper time along any causal curve from Sₐ to q. So between slices a and b, nothing accumulates more than b − a. An astronaut back from a fast trip and her stay-at-home twin are on the same slice, co-occurring, with different ages. Our own motion through the cosmic background costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year relative to comoving clocks on the same slices, before counting gravity and our other motions.
+where d(S_a, q) is the longest proper time along any causal curve from S_a to q. So between slices a and b, nothing accumulates more than b − a. An astronaut back from a fast trip and her stay-at-home twin are on the same slice, co-occurring, with different ages. Our own motion through the cosmic background costs our clocks roughly v²/2c² ≈ 7.6 × 10⁻⁷, about 24 seconds a year relative to comoving clocks on the same slices, before counting gravity and our other motions.
 
 In the block, every τ-slice exists equally. The loaf is the universe as a whole, and a τ-slice is one full-width instant of it, so co-occurring just means sharing a slice. None of that needs a special now, and the standard block doesn't have one.
 
